@@ -1,0 +1,15 @@
+{
+  "branch": "python-3.11.11-fastapi-0.115.12",
+  "framework": "fastapi",
+  "version": "0.115.12",
+  "start": "python -m uvicorn app:app --host 127.0.0.1 --port 3000",
+  "probes": [
+    "GET /health \u2192 200",
+    "GET /error \u2192 500"
+  ],
+  "python": "3.11.11",
+  "entries": [
+    "app.py"
+  ],
+  "install": "python -m pip install -r requirements.txt"
+}
