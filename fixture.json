@@ -1,0 +1,11 @@
+{
+  "branch": "vue-3.4.38",
+  "framework": "Vue",
+  "version": "3.4.38",
+  "start": "npm run build && npm start",
+  "probes": [
+    "Click #trigger-error \u2192 app error handler writes #handled-error"
+  ],
+  "node": "22.22.0",
+  "entry": "src/main.js"
+}
