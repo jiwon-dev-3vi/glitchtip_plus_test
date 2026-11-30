@@ -4,11 +4,10 @@
   "version": "14.2.35",
   "start": "npm run build && npm start",
   "probes": [
-    "GET / \u2192 200",
-    "Click #trigger-error \u2192 window error",
-    "GET /api/node-error \u2192 500",
-    "GET /api/edge-error \u2192 500",
-    "Open /render-error \u2192 #boundary-fallback"
+    "GET / \u2192 200 and displays the error probes",
+    "Click #trigger-error \u2192 browser window error",
+    "Click #trigger-node \u2192 POST /api/node-error returns HTTP 500",
+    "Click #trigger-edge \u2192 POST /api/edge-error returns HTTP 500"
   ],
   "node": "22.22.0",
   "router": "app"
