@@ -1,0 +1,15 @@
+{
+  "branch": "next-14.2.35",
+  "framework": "Next.js",
+  "version": "14.2.35",
+  "start": "npm run build && npm start",
+  "probes": [
+    "GET / \u2192 200",
+    "Click #trigger-error \u2192 window error",
+    "GET /api/node-error \u2192 500",
+    "GET /api/edge-error \u2192 500",
+    "Open /render-error \u2192 #boundary-fallback"
+  ],
+  "node": "22.22.0",
+  "router": "app"
+}
