@@ -1,0 +1,17 @@
+{
+  "branch": "node-22.12.0",
+  "framework": "Express",
+  "version": "4.21.2",
+  "start": "npm start",
+  "probes": [
+    "GET /health \u2192 200",
+    "GET /error \u2192 500"
+  ],
+  "node": "22.12.0",
+  "sdk": {
+    "runtime": "backend",
+    "entry": "index.js",
+    "module": "@sentry/node",
+    "version": "11.5.0"
+  }
+}
