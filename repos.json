@@ -2,31 +2,11 @@
   "repos": [
     {
       "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
+      "branch": "python-3.11.11-fastapi-0.115.12"
+    },
+    {
+      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
       "branch": "node-22.12.0"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "browser-ts-5.0.3"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "vite-2.3.8"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "react-18.3.1"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "vue-3.4.38"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "svelte-4.2.20"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "angular-19.2.15"
     },
     {
       "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
@@ -34,23 +14,7 @@
     },
     {
       "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "nuxt-3.14.1592"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "nestjs-10.4.20"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "python-3.11.11-django-5.2.8"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "python-3.11.11-fastapi-0.115.12"
-    },
-    {
-      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
-      "branch": "python-3.11.11-flask-3.1.1"
+      "branch": "vue-3.4.38"
     }
   ]
 }
