@@ -4,7 +4,9 @@
   "version": "3.4.38",
   "start": "npm run build && npm start",
   "probes": [
-    "Click #trigger-error \u2192 app error handler writes #handled-error"
+    "GET / \u2192 200 and displays the error probes",
+    "Click #trigger-error \u2192 app error handler writes #handled-error",
+    "Click #trigger-browser \u2192 browser window error"
   ],
   "node": "22.22.0",
   "entry": "src/main.js"
