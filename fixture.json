@@ -4,8 +4,9 @@
   "version": "0.115.12",
   "start": "python -m uvicorn app:app --host 127.0.0.1 --port 3000",
   "probes": [
+    "GET / \u2192 200 and displays the error probe",
     "GET /health \u2192 200",
-    "GET /error \u2192 500"
+    "Click #trigger-error \u2192 POST /error returns HTTP 500 in #result"
   ],
   "python": "3.11.11",
   "entries": [
