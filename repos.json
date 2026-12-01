@@ -15,6 +15,10 @@
     {
       "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
       "branch": "vue-3.4.38"
+    },
+    {
+      "url": "https://github.com/jiwon-dev-3vi/glitchtip_plus_test.git",
+      "branch": "nuxt-4.7.1"
     }
   ]
 }
