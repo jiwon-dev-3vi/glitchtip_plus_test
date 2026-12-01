@@ -1,0 +1,13 @@
+{
+  "branch": "nuxt-4.7.1",
+  "framework": "Nuxt",
+  "version": "4.7.1",
+  "start": "npm run build && npm start",
+  "probes": [
+    "GET / → 200 and displays the error probes",
+    "Click #trigger-browser → browser window error",
+    "Click #trigger-server → POST /api/server-error returns HTTP 500"
+  ],
+  "node": "22.23.4",
+  "entry": "app/app.vue"
+}
