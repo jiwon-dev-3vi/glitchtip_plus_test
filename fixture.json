@@ -9,5 +9,5 @@
     "Click #trigger-server → POST /api/server-error returns HTTP 500"
   ],
   "node": "22.23.4",
-  "entry": "app/app.vue"
+  "entry": "index.js"
 }
