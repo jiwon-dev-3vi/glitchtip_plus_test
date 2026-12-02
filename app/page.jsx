@@ -7,7 +7,7 @@ export default function Page() {
 
   function throwBrowserError() {
     window.setTimeout(() => {
-      throw new Error('fixture:next-14.2.35:browser');
+      throw new Error('fixture:next-16.4.0:browser');
     }, 0);
   }
 
@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <main>
       <h1>Next.js 오류 수집 테스트</h1>
-      <p><code>next-14.2.35</code></p>
+      <p><code>next-16.4.0</code></p>
       <p><button type="button" id="trigger-error" onClick={throwBrowserError}>브라우저 오류 발생</button></p>
       <p><button type="button" id="trigger-node" onClick={() => triggerServerError('/api/node-error')}>Node 런타임 오류 발생</button></p>
       <p><button type="button" id="trigger-edge" onClick={() => triggerServerError('/api/edge-error')}>Edge 런타임 오류 발생</button></p>

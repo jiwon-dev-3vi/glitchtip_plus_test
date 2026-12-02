@@ -1,7 +1,7 @@
 {
   "branch": "next-14.2.35",
   "framework": "Next.js",
-  "version": "14.2.35",
+  "version": "16.4.0",
   "start": "npm run build && npm start",
   "probes": [
     "GET / \u2192 200 and displays the error probes",
